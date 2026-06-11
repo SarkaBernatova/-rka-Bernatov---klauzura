@@ -1,0 +1,139 @@
+html {
+  font-family: "Lato";
+}
+
+h1 {
+  color: rgb(255, 255, 255);
+  font-size: 450%;
+  text-align: center;
+  letter-spacing: 2px;
+  font-weight: 900;
+  margin-bottom: 5%;
+  margin-top: -4%;
+}
+h2 {
+  color: rgb(255, 255, 255);
+  background-color: rgba(197, 124, 169, 0);
+  font-size: 150%;
+  font-weight: 400;
+  text-align: center;
+  margin-top: 1%;
+  margin-bottom: 1%;
+}
+p {
+  color: rgb(255, 255, 255);
+  background-color: rgba(197, 124, 169, 0);
+  font-size: 115%;
+  font-weight: 300;
+  text-align: left;
+  margin-bottom: 0%;
+  margin-top: 3%;
+}
+
+img {
+  height: 680px;
+  width: auto;
+  margin-bottom: 0%;
+  margin-top: -10%;
+}
+body {
+  padding-left: 250px;
+  background-image: url("zluta\ back.png");
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position: center 75px;
+}
+.horniK {
+  margin-bottom: 0%;
+  margin-top: 4%;
+  height: 300px;
+  width: auto;
+}
+.kazeta {
+  margin-top: 6%;
+
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+
+audio {
+  width: 700px;
+  height: 40px;
+  margin-left: 4cm;
+  margin-top: 11%;
+}
+.popis {
+  text-align: left;
+}
+
+.flex-kontejner {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start 50px;
+  margin-left: -6cm;
+  margin-bottom: 2cm;
+  margin-top: 7cm;
+}
+
+.text-obsah {
+  flex: 1;
+}
+
+.obrazky {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  width: 750px;
+}
+
+.obrazky img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.samolepky {
+  margin-bottom: 3cm;
+  margin-top: 8cm;
+  display: flex;
+  gap: 400px;
+  display: mid;
+}
+
+.samolepky img {
+}
+.A {
+  flex: 2;
+  size: 1cm;
+  width: 1cm;
+  height: auto;
+  display: block;
+}
+.B {
+  flex: 2;
+  size: 2cm;
+  width: 2cm;
+  height: auto;
+  display: block;
+  margin-right: 5cm;
+}
+
+button {
+  font-family: lato;
+  color: 197, 124, 169, 0;
+
+  background-color: rgb(255, 255, 255);
+  font-size: 150%;
+
+  padding: 10px 25px;
+  border-radius: 40%;
+  cursor: pointer;
+  font-weight: 800;
+}
+.tlacitko {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  margin-right: 6cm;
+  margin-top: 6cm;
+}
